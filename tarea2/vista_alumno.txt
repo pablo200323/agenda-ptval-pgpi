@@ -1,5 +1,5 @@
 VISTA DEL ALUMNO
 
 Muestra la agenda del día con pictogramas.
-Orden: las tareas se muestran por fecha de creación.
+Orden: las tareas se muestran por hora de inicio.
 Finalización: el alumno marca cada tarea terminada con un botón grande.

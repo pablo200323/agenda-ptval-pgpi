@@ -22,12 +22,13 @@ Se simula el trabajo de un equipo de tres miembros en dos tareas paralelas de la
 | `Tarea2_vistas_principales` | `main` | Miembro B, Miembro C | Miembro C |
 | `Tarea2_MiembroB` | `Tarea2_vistas_principales` | Miembro B | Miembro B |
 | `Tarea2_MiembroC` | `Tarea2_vistas_principales` | Miembro C | Miembro C |
+| `PTVAL-4-orden-tareas-alumno` | `main` | Miembro C | Miembro C |
 
 ## Flujo de trabajo
 
 1. El responsable crea la rama de la tarea a partir de `main` y añade los ficheros iniciales.
 2. Cada participante trabaja en su rama personal y, cuando termina, abre una *pull request* hacia la rama de la tarea.
 3. Cuando todos han terminado, el responsable abre una *pull request* de la rama de la tarea a `main`.
-4. Las versiones se marcan en `main` con etiquetas. La versión `v1.0.0` reúne las dos tareas.
+4. Las versiones se marcan en `main` con etiquetas. La versión `v1.0.0` reúne las dos tareas y la `v1.0.1` corrige la incidencia PTVAL-4 de Jira.
 
 Las *pull requests* se integran con un commit de unión y las ramas no se borran, para que el historial muestre cada contribución.
