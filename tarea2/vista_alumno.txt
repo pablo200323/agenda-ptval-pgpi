@@ -1,3 +1,4 @@
 VISTA DEL ALUMNO
 
 Muestra la agenda del día con pictogramas.
+Orden: las tareas se muestran por fecha de creación.
