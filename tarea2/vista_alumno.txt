@@ -1,0 +1,3 @@
+VISTA DEL ALUMNO
+
+Muestra la agenda del día con pictogramas.
