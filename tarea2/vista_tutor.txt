@@ -1,3 +1,5 @@
 VISTA DEL TUTOR
 
 Muestra la lista de alumnos asignados.
+Selección: al pulsar un alumno se abre su agenda.
+Resumen: junto a cada alumno aparece el número de tareas pendientes.
