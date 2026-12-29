@@ -1,3 +1,4 @@
 ASOCIACIÓN ALUMNO-TUTOR
 
 Cada alumno tiene asignado un tutor.
+Asignación: el administrador elige el tutor al registrar al alumno.
