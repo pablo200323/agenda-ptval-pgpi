@@ -1,0 +1,5 @@
+GESTIÓN DE USUARIOS
+
+Tipos de usuario: alumno, tutor y administrador.
+Alta: el administrador registra el nombre, el tipo de usuario y la foto.
+Baja: el usuario se desactiva y se conserva su historial.
